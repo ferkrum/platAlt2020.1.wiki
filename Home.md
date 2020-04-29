@@ -5,3 +5,11 @@
 Essa página visa organizarmos o histórico de pesquisa de cada grupo ao longo do processo de desenvolvimento de seus projetos. 
 
 [[Projetos]]
+
+# Projetos de Jogos em Plataformas alternativas:
+
+## Lista de Projetos:
+1. Grupo A
+2. Grupo B
+
+
