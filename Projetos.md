@@ -1,1 +1,0 @@
-Projetos de Plataformas Alternativas (Ed. 2020.1/POA)
