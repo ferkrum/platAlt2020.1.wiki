@@ -1,1 +1,1 @@
-_Dicas sobre formatação dos documentos no Github [aqui](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)._
+_Dicas sobre formatação dos documentos no Github, clique [aqui](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)._
