@@ -1,1 +1,1 @@
-_rodapé_
+_Dicas sobre formatação dos documentos no Github [aqui](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)._
