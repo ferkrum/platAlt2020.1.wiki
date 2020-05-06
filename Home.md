@@ -9,4 +9,4 @@ Essa página visa organizarmos o histórico de pesquisa de cada grupo ao longo d
 2. Grupo C: Título jogo (editar) | [Vídeo YT](https://youtu.be/c_K2CHH04UM). Concept Doc.
 2. Grupo D: Título jogo (editar) | [Vídeo YT](https://youtu.be/c_K2CHH04UM). Concept Doc.
 
-
+* [[Grupo A: Gravity Maze]]
