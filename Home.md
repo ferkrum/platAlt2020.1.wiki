@@ -4,9 +4,7 @@ Essa página visa organizarmos o histórico de pesquisa de cada grupo ao longo d
 
 
 ## Lista de Projetos:
-1. Grupo A: Gravity Maze | [Vídeo YT](https://youtu.be/x1nT7drDKWo). Concept Doc.
-2. Grupo B: Shoot Saber | [Vídeo YT](https://youtu.be/c_K2CHH04UM). Concept Doc.
-2. Grupo C: Título jogo (editar) | [Vídeo YT](https://youtu.be/c_K2CHH04UM). Concept Doc.
-2. Grupo D: Título jogo (editar) | [Vídeo YT](https://youtu.be/c_K2CHH04UM). Concept Doc.
-
-* [[Grupo A: Gravity Maze]]
+* [[Grupo A: Gravity Maze]] | [Vídeo](https://youtu.be/x1nT7drDKWo). Concept Doc.
+* [[Grupo B: Shoot Saber]] | [Vídeo](https://youtu.be/c_K2CHH04UM). Concept Doc.
+* [[Grupo C: tanque Simulator]] | [Vídeo](https://youtu.be/c_K2CHH04UM). Concept Doc.
+* [[Grupo D: Título jogo]] | [Vídeo](https://youtu.be/c_K2CHH04UM). Concept Doc.
