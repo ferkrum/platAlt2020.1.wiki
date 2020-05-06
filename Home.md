@@ -4,7 +4,7 @@ Essa página visa organizarmos o histórico de pesquisa de cada grupo ao longo d
 
 
 ## Lista de Projetos:
-1. Grupo A: Título jogo (editar) | [Vídeo apresentação Youtube - editar link](Link)
+1. Grupo A: Gravity Maze | [Vídeo apresentação Youtube - editar link](Link)
 2. Grupo B: Título jogo (editar) | [Vídeo apresentação Youtube - editar link](Link)
 2. Grupo C: Título jogo (editar) | [Vídeo apresentação Youtube - editar link](Link)
 2. Grupo D: Título jogo (editar) | [Vídeo apresentação Youtube - editar link](Link)
