@@ -1,1 +1,10 @@
-_Dicas sobre formatação dos documentos no Github, clique [aqui](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)._
+Nome dos desenvolvedores do game:
+
+* Eduardo Zwetsch
+* Hugo Basso
+* Rodrigo Zwetsch
+* Vitória Ramos
+
+Histórico de desenvolvimento:
+
+29/04 - Entrega do protótipo funcional
