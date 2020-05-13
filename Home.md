@@ -10,6 +10,6 @@ Essa página visa organizarmos o histórico de pesquisa de cada grupo ao longo d
 * [[Grupo D: Pigeon Delivery]] | [Vídeo](https://www.loom.com/share/a507cdfe5b8c4ab9aeee9485669b45da). Concept Doc.
 * [[Grupo E: Spaceship Warrior]] | [Vídeo](https://youtu.be/HUWjxQZdo7o). Concept Doc.
 
-## Cronograma de desenvolvimento:
-* S11
-* S12
+
+## Outros
+Acesse e contribua para nossa lista de [[referências]]!
