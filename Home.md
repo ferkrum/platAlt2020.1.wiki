@@ -12,4 +12,4 @@ Essa página visa organizarmos o histórico de pesquisa de cada grupo ao longo d
 
 
 ## Outros
-Acesse e contribua para nossa lista de [[referências]]!
+Acesse e contribua à nossa lista de [[referências]]!
