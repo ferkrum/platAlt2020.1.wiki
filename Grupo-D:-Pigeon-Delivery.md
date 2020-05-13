@@ -3,9 +3,9 @@
 # Pigeon Delivery
 
 Nome dos Integrantes:
--> Felipe M
--> Christiano W
--> Luiz R
+* Felipe M
+* Christiano W
+* Luiz R
 
 
 ## Log de desenvolvimento:
