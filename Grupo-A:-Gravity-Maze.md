@@ -1,8 +1,10 @@
 Nome dos desenvolvedores do game:
-* Nome 1
-* Nome 2
-* Nome 3
+
+* Eduardo Zwetsch
+* Hugo Basso
+* Rodrigo Zwetsch
+* Vitória Ramos
 
 Histórico de desenvolvimento:
 
-1. 
+29/04 - Entrega do protótipo funcional
