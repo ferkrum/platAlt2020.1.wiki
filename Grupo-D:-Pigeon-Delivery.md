@@ -17,4 +17,10 @@ Nome dos Integrantes:
 
 
 * 2020-05-13:
--> Início da lógica de desenvolvimento do protótipo
+-> Início da lógica de desenvolvimento do protótipo.
+
+* 2020-05-17:
+->Comunicação funcional com sensor ultrassônico: somente um.
+
+* 2020-05-18 / 2020-05-19:
+->Comunicação funcional com sensor ultrassônico: dois sensores.
