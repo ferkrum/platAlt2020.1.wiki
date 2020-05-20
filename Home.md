@@ -1,7 +1,8 @@
 # Bem vindos à página Wiki da Atividade Acadêmica Plataformas Alternativas (Ed. 2020.1)!
 
-Essa página visa organizarmos o histórico de pesquisa de cada grupo ao longo do processo de desenvolvimento de seus projetos. 
-Cada grupo é responsável pela sua própria documentação e pelo funcionamento correto dos links para seus documentos e vídeos. 
+Essa página visa organizarmos o histórico de pesquisa de cada grupo ao longo do processo de desenvolvimento de seus projetos. Clicando nos grupos, abrirá a página wiki com o histórico de pesquisa de cada um*.
+
+*_Cada grupo é responsável pela sua própria documentação e pelo funcionamento correto dos links para seus documentos e vídeos._ 
 
 
 ## Lista de Projetos:
