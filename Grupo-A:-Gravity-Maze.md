@@ -8,3 +8,7 @@ Nome dos desenvolvedores do game:
 Histórico de desenvolvimento:
 
 29/04 - Entrega do protótipo funcional
+
+
+
+Para mais informações sobre nosso projeto, acesse [aqui](https://github.com/ferkrum/platAlt2020.1/blob/master/projetos/Grupo%20A%20-%20Gravity%20Maze/readme.md).
