@@ -24,3 +24,11 @@ Nome dos Integrantes:
 
 * 2020-05-18 / 2020-05-19:
 ->Comunicação funcional com sensor ultrassônico: dois sensores.
+
+* 2020-05-20:
+->Criação Game Design Document (GDD).
+
+* 2020-05-27:
+->Ajuste da página Git.
+->Compartilhamento vídeos 1,2,3.
+->Definições de responsabilidades.
