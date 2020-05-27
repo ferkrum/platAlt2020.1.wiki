@@ -7,6 +7,10 @@ Nome dos Integrantes:
 * Christiano W
 * Luiz R
 
+Caso queira mais informações veja a página do nosso projeto!
+<br/>
+<br/>
+[Pigeon Delivery - Page](https://github.com/ferkrum/platAlt2020.1/tree/master/projetos/Grupo%20D%20-%20Pigeon%20Delivery)
 
 ## Log de desenvolvimento:
 
