@@ -33,7 +33,8 @@ Caso queira mais informações veja a página do nosso projeto!
 ->Criação Game Design Document (GDD).
 
 * 2020-05-27:
-->Ajuste da página Git.\n
-->Compartilhamento vídeos 1,2,3.\n
-->Definições de responsabilidades.\n
-->commit do projeto dentro da pasta do grupo. Uma dica, para acessar as pastas com espaço (usando git bash) usem "" (aspas), por exemplo: "Grupo D - Pigeon Delivery"
+->Ajuste da página Git.  
+->Compartilhamento vídeos 1,2,3.  
+->Definições de responsabilidades.  
+->commit do projeto dentro da pasta do grupo. Uma dica, para acessar as pastas com espaço (usando git bash) usem "" (aspas), por exemplo: "Grupo D - Pigeon Delivery"  
+
