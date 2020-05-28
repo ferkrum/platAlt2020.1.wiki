@@ -7,7 +7,7 @@ Essa página visa organizarmos o histórico de pesquisa de cada grupo ao longo d
 
 ## Lista de Projetos:
 * [[Grupo A: Gravity Maze]] | [Vídeo](https://youtu.be/x1nT7drDKWo). Concept Doc.
-* [[Grupo B: Shoot Saber]] | [Vídeo](https://youtu.be/c_K2CHH04UM). Concept Doc.
+* [[Grupo B: Shoot Saber]] | [Vídeo](https://youtu.be/c_K2CHH04UM). [Concept Doc](https://github.com/ferkrum/platAlt2020.1/blob/master/projetos/Grupo%20B%20-%20Shoot%20Saber/Concept%20Doc..pdf).
 * [[Grupo C: Tank War Drawing]] | [Vídeo](https://www.loom.com/share/ff7b07273a1c401d913f46a72db2992f). Concept Doc.
 * [[Grupo D: Pigeon Delivery]] | [Vídeo](https://www.loom.com/share/a507cdfe5b8c4ab9aeee9485669b45da). [Concept Doc](https://github.com/ferkrum/platAlt2020.1/blob/master/projetos/Grupo%20D%20-%20Pigeon%20Delivery/Concept%20-%20Pigeon%20Delivery.pdf).
 * [[Grupo E: Spaceship Warrior]] | [Vídeo](https://youtu.be/HUWjxQZdo7o). Concept Doc.
