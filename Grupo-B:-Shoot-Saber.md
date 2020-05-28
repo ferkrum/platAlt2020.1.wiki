@@ -1,8 +1,8 @@
 # Shoot Saber
 
-Nome dos Integrantes:Gabriel Borges, Giovanne Crepaldi, Guilherme Gnoatto e Matheus Ferrão
+Nome dos Integrantes: Gabriel Borges, Giovanne Crepaldi, Guilherme Gnoatto e Matheus Ferrão
 
-
+Um jogo onde a mecânica principal é defender os tiros através de um sabre de luz movimentado por um potenciometro, também podendo trocar a cor do sabre para defender tiros de outra cor, respectivamente.
 
 ## Log de desenvolvimento:
 2020-04-29: -> Primeiro protótipo funcional com potenciômetro + video.
