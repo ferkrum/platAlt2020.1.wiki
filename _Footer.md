@@ -1,6 +1,1 @@
-Nomes dos Membros:
-Gerrit Boneberger de Werk
-Anderson Paim
-Thiago Costa
-
-20/05 - Modelo da Tank pronto e textura UV feita para futuras skins para o jogo.
+Refs p/ formatação de Markdown no Github [aqui](https://help.github.com/pt/github/writing-on-github/basic-writing-and-formatting-syntax).
