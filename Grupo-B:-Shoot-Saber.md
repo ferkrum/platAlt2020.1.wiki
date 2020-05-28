@@ -1,10 +1,10 @@
-Shoot Saber
+# Shoot Saber
 
 Nome dos Integrantes:Gabriel Borges, Giovanne Crepaldi, Guilherme Gnoatto e Matheus Ferrão
 
 
 
-Log de desenvolvimento:
+## Log de desenvolvimento:
 2020-04-29: -> Primeiro protótipo funcional com potenciômetro + video.
 
 2020-05-06: -> Potenciômetro funcionando bem + resolução de colisões.
