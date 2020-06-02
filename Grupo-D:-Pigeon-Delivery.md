@@ -38,3 +38,7 @@ Caso queira mais informações veja a página do nosso projeto!
 ->Definições de responsabilidades.  
 ->commit do projeto dentro da pasta do grupo. Uma dica, para acessar as pastas com espaço (usando git bash) usem "" (aspas), por exemplo: "Grupo D - Pigeon Delivery"  
 
+*2020-06-02:
+->Conceito da caixa do projeto
+->Mudança na caixa: Formaro de L, e não fechada por completo.
+
