@@ -43,3 +43,6 @@ Caso queira mais informações veja a página do nosso projeto!
 ->Mudança na caixa: Formaro de L, e não fechada por completo.
 ->Sensor KY-038: Testes com LED (som ligando LED).
 
+* 2020-06-03:
+->Sensor KY-038: Escrevendo na porta serial
+
