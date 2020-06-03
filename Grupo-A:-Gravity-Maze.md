@@ -11,7 +11,7 @@ Histórico de desenvolvimento:
 
 30/5 - Giroscópio funcionando para controlar o mapa.
      - Luz de proximidade funcionando.
-     - Geramos os labirintos usando [esse](http://www.mazegenerator.net)site.
+     - Geramos os labirintos usando [esse](http://www.mazegenerator.net) site.
 
 31/5 - Modelamos 10 mapas.
      - Tentativa de integrar o código do giroscópio com o da luz.
