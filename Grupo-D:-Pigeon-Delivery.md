@@ -41,4 +41,5 @@ Caso queira mais informações veja a página do nosso projeto!
 * 2020-06-02:
 ->Conceito da caixa do projeto
 ->Mudança na caixa: Formaro de L, e não fechada por completo.
+->Sensor KY-038: Testes com LED (som ligando LED).
 
