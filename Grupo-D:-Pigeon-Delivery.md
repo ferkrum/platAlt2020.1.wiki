@@ -15,8 +15,8 @@ Caso queira mais informações veja a página do nosso projeto!
 ## Log de desenvolvimento:
 
 * 2020-05-06:  
--> Colocar a pomba(controle) dentro de uma caixa de acrílico. (ou outro material)
--> Sensores: Ultrassom + Áudio
+-> Colocar a pomba(controle) dentro de uma caixa de acrílico. (ou outro material)  
+-> Sensores: Ultrassom + Áudio  
 
 
 
