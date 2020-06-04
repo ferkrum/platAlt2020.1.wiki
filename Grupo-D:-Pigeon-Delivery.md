@@ -14,35 +14,35 @@ Caso queira mais informações veja a página do nosso projeto!
 
 ## Log de desenvolvimento:
 
-* 2020-05-06:
+* 2020-05-06:  
 -> Colocar a pomba(controle) dentro de uma caixa de acrílico. (ou outro material)
 -> Sensores: Ultrassom + Áudio
 
 
 
-* 2020-05-13:
+* 2020-05-13:  
 -> Início da lógica de desenvolvimento do protótipo.
 
-* 2020-05-17:
+* 2020-05-17:  
 ->Comunicação funcional com sensor ultrassônico: somente um.
 
-* 2020-05-18 / 2020-05-19:
+* 2020-05-18 / 2020-05-19:  
 ->Comunicação funcional com sensor ultrassônico: dois sensores.
 
-* 2020-05-20:
+* 2020-05-20:  
 ->Criação Game Design Document (GDD).
 
-* 2020-05-27:
+* 2020-05-27:  
 ->Ajuste da página Git.  
 ->Compartilhamento vídeos 1,2,3.  
 ->Definições de responsabilidades.  
 ->commit do projeto dentro da pasta do grupo. Uma dica, para acessar as pastas com espaço (usando git bash) usem "" (aspas), por exemplo: "Grupo D - Pigeon Delivery"  
 
-* 2020-06-02:
-->Conceito da caixa do projeto
-->Mudança na caixa: Formaro de L, e não fechada por completo.
-->Sensor KY-038: Testes com LED (som ligando LED).
+* 2020-06-02:  
+->Conceito da caixa do projeto  
+->Mudança na caixa: Formaro de L, e não fechada por completo.  
+->Sensor KY-038: Testes com LED (som ligando LED).  
 
-* 2020-06-03:
+* 2020-06-03:  
 ->Sensor KY-038: Escrevendo na porta serial
 
