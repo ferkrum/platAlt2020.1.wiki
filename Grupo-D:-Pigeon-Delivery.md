@@ -46,10 +46,10 @@ Caso queira mais informações veja a página do nosso projeto!
 * 2020-06-03:  
 ->Sensor KY-038: Escrevendo na porta serial
 
-* 2020-06-05:
--> KY-038: Comunicação com Unity funcional.
+* 2020-06-05:<br/>
+-> KY-038: Comunicação com Unity funcional.<br/>
 -> Mecânica drop implementada. 
 
-* 2020-06-08:
+* 2020-06-08:<br/>
 ->Sprites cenários: Caixas, Ruas, Background.
 
