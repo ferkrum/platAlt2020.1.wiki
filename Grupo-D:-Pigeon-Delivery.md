@@ -50,3 +50,6 @@ Caso queira mais informações veja a página do nosso projeto!
 -> KY-038: Comunicação com Unity funcional.
 -> Mecânica drop implementada. 
 
+* 2020-06-08:
+->Sprites cenários: Caixas, Ruas, Background.
+
