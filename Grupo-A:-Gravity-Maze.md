@@ -18,6 +18,8 @@ Histórico de desenvolvimento:
 
 03/6 - Tirando dúvidas.
 
+10/6 - Código da luz totalmente integrado com o Giroscópio
+
 Falta:
 -Som.
 -Fazer a Unity solicitar em qual porta o jogo será rodado.
