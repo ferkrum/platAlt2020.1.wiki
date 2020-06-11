@@ -14,3 +14,5 @@ Um jogo onde a mecânica principal é defender os tiros através de um sabre de 
 2020-05-20: -> Programação para tiros de outra cor.
 
 2020-05-27: -> Começo de ajuste para a troca de cor do sabre interagir com o botão do arduino.
+
+2020-06-11: -> Conseguimos pegar o retorno do botao por um "SplitChar", mas ainda nao esta funcionando com o jogo pois manda mensagens inconstantes.
