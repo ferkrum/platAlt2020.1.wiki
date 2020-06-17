@@ -60,4 +60,5 @@ Caso queira mais informações veja a página do nosso projeto!
 -> Cabos passando para fora.<br/>
 -> "Pomba" com componentes e fios dentro.<br/>
 -> Sofisticação da pomba.<br/>
+-> Nova versão do projeto no repositório.  
 
