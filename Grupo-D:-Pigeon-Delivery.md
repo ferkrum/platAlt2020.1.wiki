@@ -54,10 +54,10 @@ Caso queira mais informações veja a página do nosso projeto!
 ->Sprites cenários: Caixas, Ruas, Background.
 
 * 2020-06-15 / 2020-06-16 / 2020-06-17:<br/>
-->Criação da caixa base.
--> Elementos dentro.
--> Teste microfone / LED.
--> Cabos passando para fora.
--> "Pomba" com componentes e fios dentro.
--> Sofisticação da pomba.
+->Criação da caixa base.<br/>
+-> Elementos dentro.<br/>
+-> Teste microfone / LED.<br/>
+-> Cabos passando para fora.<br/>
+-> "Pomba" com componentes e fios dentro.<br/>
+-> Sofisticação da pomba.<br/>
 
