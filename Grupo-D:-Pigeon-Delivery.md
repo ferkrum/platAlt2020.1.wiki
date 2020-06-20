@@ -62,3 +62,5 @@ Caso queira mais informações veja a página do nosso projeto!
 -> Sofisticação da pomba.<br/>
 -> Nova versão do projeto no repositório.  
 
+* 2020-06-20:  
+-> Criação da arte e do sprite sheet da pomba, além do .anim na unity  
