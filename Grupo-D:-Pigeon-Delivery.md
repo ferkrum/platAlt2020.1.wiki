@@ -64,3 +64,6 @@ Caso queira mais informações veja a página do nosso projeto!
 
 * 2020-06-20:  
 -> Criação da arte e do sprite sheet da pomba, além do .anim na unity  
+
+* 2020-06-24:
+-> Término da caixa, criação do vídeo, fim do projeto.
