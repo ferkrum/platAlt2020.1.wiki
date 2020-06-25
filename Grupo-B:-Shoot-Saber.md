@@ -4,6 +4,8 @@ Nome dos Integrantes: Gabriel Borges, Giovanne Crepaldi, Guilherme Gnoatto e Mat
 
 Um jogo onde a mecânica principal é defender os tiros através de um sabre de luz movimentado por um potenciometro, também podendo trocar a cor do sabre para defender tiros de outra cor, respectivamente.
 
+Link do projeto no itch.io: https://gabrielgborges.itch.io/shoot-saber
+
 ## Log de desenvolvimento:
 2020-04-29: -> Primeiro protótipo funcional com potenciômetro + video.
 
