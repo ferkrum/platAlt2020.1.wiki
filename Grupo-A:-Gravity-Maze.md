@@ -25,6 +25,7 @@ Histórico de desenvolvimento:
 24/06 - Projeto concluído/ Controle concluído
 
 --> Link para o itch.io: (https://edu060.itch.io/gravity-maze)
+
 Falta:
 -Som.
 -Fazer a Unity solicitar em qual porta o jogo será rodado.
