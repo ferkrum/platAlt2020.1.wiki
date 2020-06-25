@@ -20,6 +20,11 @@ Histórico de desenvolvimento:
 
 10/6 - Código da luz totalmente integrado com o Giroscópio
 
+17/06 - Caixa do controle em construção/quase completa. Jogo quase completo.
+
+24/06 - Projeto concluído/ Controle concluído
+
+--> Link para o itch.io: (https://edu060.itch.io/gravity-maze)
 Falta:
 -Som.
 -Fazer a Unity solicitar em qual porta o jogo será rodado.
