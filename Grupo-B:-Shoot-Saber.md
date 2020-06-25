@@ -18,3 +18,5 @@ Um jogo onde a mecânica principal é defender os tiros através de um sabre de 
 2020-06-11: -> Conseguimos pegar o retorno do botao por um "SplitChar", mas ainda nao esta funcionando com o jogo pois manda mensagens inconstantes.
 
 2020-06-17: -> A lógica de comunicação entre arduino e unity foi mudada, agora o botão e sabre são usados simultaneamente sem problemas. Estamos agora colocando todos assets que haviamos coletado na cena da Unity e começaremos a montar o mapa principal. Também adicionamos um led no arduino para acender caso a cor do sabre esteja marcada como Vermelha.
+
+2020-06-24: -> Entrega final com o jogo funcionando em sua principal idéia de comunicação com o arduino. Os niveis começam a criar cópias de si caso o jogador sobreviva, e assim ele segue até morrer ou atingir o numero de pontos suficientes para a vitória (45).
