@@ -26,11 +26,4 @@ Histórico de desenvolvimento:
 
 --> Link para o itch.io: (https://edu060.itch.io/gravity-maze)
 
-Falta:
--Som.
--Fazer a Unity solicitar em qual porta o jogo será rodado.
--Gerar janela de debug(unity).
--Fazer o jogo funcionar(juntando o código do giroscópio com o da luz).
--Texturizar os mapas.
-
 Para mais informações sobre nosso projeto, acesse [aqui](https://github.com/ferkrum/platAlt2020.1/blob/master/projetos/Grupo%20A%20-%20Gravity%20Maze/readme.md).
