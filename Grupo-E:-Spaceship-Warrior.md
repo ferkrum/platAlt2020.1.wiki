@@ -1,4 +1,4 @@
-Desenvolvedores:
+Developers:
 * Lucas Franco
 * Nathan Schneider
 
