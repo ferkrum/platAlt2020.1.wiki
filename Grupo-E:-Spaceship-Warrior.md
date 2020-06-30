@@ -2,6 +2,6 @@ Desenvolvedores:
 * Lucas Franco
 * Nathan Schneider
 
-![](https://imgur.com/a/GnEcBaN)
+![ARDUINO SKETCH](https://i.imgur.com/KUxgcC3.png)
 
 -> itch.io: https://projetogb.itch.io/spaceshipwarrior
