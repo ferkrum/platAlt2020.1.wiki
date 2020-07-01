@@ -1,11 +1,13 @@
-Nome dos desenvolvedores do game:
+## Gravity Maze
+
+### Nome dos desenvolvedores do game:
 
 * Eduardo Zwetsch
 * Hugo Basso
 * Rodrigo Zwetsch
 * Vitória Ramos
 
-Histórico de desenvolvimento:
+### Histórico de desenvolvimento:
 
 29/04 - Entrega do protótipo funcional
 
